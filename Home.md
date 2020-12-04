@@ -10,4 +10,4 @@ But whatever, let's start with the obvious; _how to use these new features._
 * [Color hacks](Color-hacks)
 * [Stroked text](Stroked-text)
 * [LDM/STM](LDM-STM)
-* [UTF8 support](UTF8-support)
+* [UTF-8 support](UTF8-support)
